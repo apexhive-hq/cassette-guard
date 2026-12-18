@@ -1,0 +1,50 @@
+{
+  "name": "cassette-guard",
+  "version": "1.0.0",
+  "description": "Offline CLI that scans recorded HTTP test fixtures (HAR, nock.back, VCR, Polly) for unmasked credentials. Report-only: no replay, no ports, no network requests.",
+  "license": "MIT",
+  "author": "ApexHive Labs <apexhive.hq@proton.me>",
+  "homepage": "https://github.com/apexhive-hq/cassette-guard",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apexhive-hq/cassette-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/apexhive-hq/cassette-guard/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "cassette-guard": "bin/cassette-guard.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test --test-reporter=spec test/*.test.js",
+    "test:e2e": "node --test --test-reporter=spec test/e2e/*.test.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build:prod": "node scripts/build-prod.mjs",
+    "cassette-guard": "node bin/cassette-guard.js"
+  },
+  "keywords": [
+    "har",
+    "nock",
+    "vcr",
+    "polly",
+    "cassette",
+    "credentials",
+    "cli"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "~5.9.3"
+  }
+}

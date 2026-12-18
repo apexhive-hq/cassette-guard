@@ -1,0 +1,10 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://api.example.com/v1/status
+    headers:
+      Accept:
+      - application/json
+  response:
+    status: [this is not: valid: yaml

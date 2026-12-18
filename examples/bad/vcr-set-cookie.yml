@@ -1,0 +1,23 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://cgdemo-user:cgdemo_UserinfoPass_NOTREAL@api.example.com/v1/login
+    body:
+      encoding: UTF-8
+      string: ''
+    headers:
+      Accept:
+      - application/json
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Set-Cookie:
+      - sid=cgdemo_Cookie_NOTREAL_sid_aa11bb22cc33; path=/; HttpOnly
+    body:
+      encoding: UTF-8
+      string: '{}'
+  recorded_at: Thu, 01 Jan 2026 00:00:00 GMT
+recorded_with: VCR 6.0.0

@@ -1,0 +1,18 @@
+[
+  {
+    "scope": "https://api.example.com:443",
+    "method": "GET",
+    "path": "/v1/search?access_token=cgdemo_AccessToken_NOTREAL_zz99yy88&api_key=cgdemo_ApiKey_NOTREAL_xk9m2p4q8r&token=cgdemo_QueryToken_NOTREAL_tt00&password=cgdemo_Password_NOTREAL_hunter-demo&signature=cgdemo_Signature_NOTREAL_deadbeef&auth=cgdemo_AuthQuery_NOTREAL_ok",
+    "body": "",
+    "status": 200,
+    "response": {
+      "ok": true
+    },
+    "reqheaders": {
+      "X-API-Key": "cgdemo_ApiKey_NOTREAL_xk9m2p4q8r",
+      "X-Auth-Token": "cgdemo_AuthToken_NOTREAL_55ee66",
+      "Proxy-Authorization": "Basic cgdemo_Proxy_NOTREAL_dXNlcjpwYXNz"
+    },
+    "headers": {}
+  }
+]

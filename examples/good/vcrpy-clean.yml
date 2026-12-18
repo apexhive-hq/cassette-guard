@@ -1,0 +1,19 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+      Authorization:
+      - Bearer ***
+    method: GET
+    uri: https://api.example.com/v1/status
+  response:
+    body:
+      encoding: utf-8
+      string: '{"ok":true}'
+    headers:
+      Content-Type:
+      - application/json
+    status: {code: 200, message: OK}
+version: 1
